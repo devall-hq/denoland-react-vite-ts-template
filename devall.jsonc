@@ -1,0 +1,14 @@
+{
+  "$schema": "https://dev-all.com/schema.json",
+  "description": "Single-package frontend application using Vite with npm as the package manager. The development server for Vite typically binds to port 5173 (detected default). No explicit dev/build/test scripts were surfaced in analysis, so services/commands are not defined here yet.",
+  "dashboard": {
+    "port": 7777,
+    "websocketPort": 9082,
+    "openBrowser": true,
+    "projectName": "Vite App",
+    "emoji": "⚡",
+    "description": "Vite-based frontend (npm). Add services/commands once scripts are available; Vite commonly serves on port 5173."
+  },
+  "services": [],
+  "commands": []
+}
